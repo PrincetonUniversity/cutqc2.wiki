@@ -2,7 +2,7 @@
 
 The following writeup details the steps to get `cuQuantum` working on a multi-GPU cluster with cuda-aware MPI. The steps were tested on the Della cluster on 09/16/2025.
 
-### cutensornet
+### cuquantum
 
 ```
 wget https://developer.download.nvidia.com/compute/cuquantum/redist/cuquantum/linux-x86_64/cuquantum-linux-x86_64-25.06.0.10_cuda12-archive.tar.xz
