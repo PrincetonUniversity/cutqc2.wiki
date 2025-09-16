@@ -60,13 +60,15 @@ nvcc tensornet_example.cu -I${CUQUANTUM_ROOT}/include -I${CUTENSOR_ROOT}/include
 
 #### Run
 
-We can run this interactively by requesting a GPU node using srun:
+We can run this interactively by requesting a GPU node using `srun`:
 
 ```
 srun -t 00:05:00 --mem=64G --gres=gpu:1 --pty /bin/bash
 export LD_LIBRARY_PATH=${CUQUANTUM_ROOT}/lib:${CUTENSOR_ROOT}/lib:${LD_LIBRARY_PATH}
 ./tensornet_example
 ```
+
+`CUQUANTUM_ROOT` and `CUTENSOR_ROOT` should be set on the compute node where you try this, of course (add them to your `~/.bash_profile` or redefine them once on the compute node).
 
 Ensure you're back on the head node before proceeding!
 
