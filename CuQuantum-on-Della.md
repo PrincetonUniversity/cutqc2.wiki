@@ -116,6 +116,7 @@ srun ~/cuQuantum/samples/cutensornet/tensornet_example_mpi_auto
 We create the conda environment at `/scratch/gpfs/vineetb/envs/cuquantum` simply to save space in the home folder. Modify as needed.
 
 ```
+module load anaconda3/2024.10
 conda create --prefix /scratch/gpfs/vineetb/envs/cuquantum1 python=3.12 pip
 conda activate /scratch/gpfs/vineetb/envs/cuquantum
 conda install conda-forge::cuquantum-python
