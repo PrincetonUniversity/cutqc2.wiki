@@ -68,6 +68,8 @@ export LD_LIBRARY_PATH=${CUQUANTUM_ROOT}/lib:${CUTENSOR_ROOT}/lib:${LD_LIBRARY_P
 ./tensornet_example
 ```
 
+Ensure you're back on the head node before proceeding!
+
 ### cuda-aware MPI example
 
 #### Compile
