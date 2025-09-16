@@ -72,6 +72,8 @@ Ensure you're back on the head node before proceeding!
 
 ### cuda-aware MPI example
 
+A successful run of this verifies that CUDA-aware MPI is working fine with cuQuantum.
+
 #### Compile
 
 ```
@@ -123,7 +125,7 @@ pip install mpi4py
 ### Run python cuda-aware MPI example
 
 The example `example22_mpi_auto.py` is packaged in the `cuQuantum` repo as `python/samples/tensornet/contraction/coarse/example22_mpi_auto.py`.
-A successful run of this verifies that CUDA-aware MPI is working fine with cuQuantum.
+A successful run of this verifies that CUDA-aware MPI is working fine with cuQuantum using Python.
 
 #### job.sbatch
 
