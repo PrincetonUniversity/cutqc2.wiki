@@ -81,7 +81,8 @@ A successful run of this verifies that CUDA-aware MPI is working fine with cuQua
 ```
 module load cudatoolkit/12.9
 cd ~/cuQuantum/samples/cutensornet
-nvcc tensornet_example_mpi_auto.cu -I${CUQUANTUM_ROOT}/include -I${CUTENSOR_ROOT}/include -L${CUQUANTUM_ROOT}/lib -L${CUTENSOR_ROOT}/lib -lcutensornet -lcutensor -o tensornet_example_mpi_auto
+export MPI_PATH=/usr/local/openmpi/cuda-12.9/4.1.8/nvhpc255/
+nvcc tensornet_example_mpi_auto.cu -I${CUQUANTUM_ROOT}/include -I${CUTENSOR_ROOT}/include -I${MPI_PATH}/include -L${CUQUANTUM_ROOT}/lib -L${CUTENSOR_ROOT}/lib -lcutensornet -lcutensor -L${MPI_PATH}/lib64 -lmpi -o tensornet_example_mpi_auto
 ```
 
 #### job.sbatch
